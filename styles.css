@@ -1,0 +1,99 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Background racing */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #7be45d, #F15A22, #d9612a);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Card utama */
+.wrapper {
+    width: 370px;
+    background: linear-gradient(180deg, #ffffff, #07dcdc);
+    padding: 35px 30px;
+    border-radius: 16px;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.7);
+    text-align: center;
+    border-top: 6px solid #fefe03;
+    border-bottom: 2px solid #ccf003;
+}
+
+/* Judul */
+.wrapper h2 {
+    margin-bottom: 28px;
+    color: #ff8400;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    position: relative;
+}
+
+/* Garis silver di bawah judul */
+.wrapper h2::after {
+    content: "";
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(90deg, #ffffff, #cfcfcf);
+    display: block;
+    margin: 10px auto 0;
+    border-radius: 3px;
+}
+
+/* Input */
+.input-box {
+    margin-bottom: 18px;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 13px 16px;
+    border-radius: 10px;
+    border: 1px solid #444;
+    background: linear-gradient(135deg, #ffffff, #ffffff);
+    color: #ffffff;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+/* Placeholder */
+.input-box input::placeholder {
+    color: #bfbfbf;
+}
+
+/* Fokus input */
+.input-box input:focus {
+    border-color: #21ed0b;
+    box-shadow: 0 0 10px rgba(217, 0, 225, 0.9);
+}
+
+/* Tombol */
+.input-box input[type="submit"] {
+    background: linear-gradient(135deg, #eb550a, #eb550a);
+    color: #000;
+    border: none;
+    cursor: pointer;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* Hover tombol */
+.input-box input[type="submit"]:hover {
+    background: linear-gradient(135deg, #f5f5f5, #bfbfbf);
+}
+
+/* Responsive */
+@media (max-width: 420px) {
+    .wrapper {
+        width: 90%;
+    }
+}
